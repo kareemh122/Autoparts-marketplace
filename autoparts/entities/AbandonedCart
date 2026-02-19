@@ -1,0 +1,42 @@
+{
+  "name": "AbandonedCart",
+  "type": "object",
+  "properties": {
+    "user_id": {
+      "type": "string"
+    },
+    "user_email": {
+      "type": "string"
+    },
+    "cart_items": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      },
+      "description": "Snapshot of cart items"
+    },
+    "cart_total": {
+      "type": "number"
+    },
+    "recovery_email_sent_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "recovery_discount_code": {
+      "type": "string"
+    },
+    "recovered_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "is_recovered": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "required": [
+    "user_email",
+    "cart_items",
+    "cart_total"
+  ]
+}

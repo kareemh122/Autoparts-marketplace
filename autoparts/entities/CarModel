@@ -1,0 +1,48 @@
+{
+  "name": "CarModel",
+  "type": "object",
+  "properties": {
+    "brand": {
+      "type": "string",
+      "description": "Car manufacturer"
+    },
+    "model": {
+      "type": "string",
+      "description": "Model name"
+    },
+    "year_start": {
+      "type": "number",
+      "description": "First production year"
+    },
+    "year_end": {
+      "type": "number",
+      "description": "Last production year"
+    },
+    "engine_types": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Available engine configurations"
+    },
+    "body_type": {
+      "type": "string",
+      "enum": [
+        "sedan",
+        "suv",
+        "hatchback",
+        "coupe",
+        "truck"
+      ],
+      "default": "sedan"
+    },
+    "image": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "brand",
+    "model",
+    "year_start"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "MaintenanceSchedule",
+  "type": "object",
+  "properties": {
+    "car_model_id": {
+      "type": "string",
+      "description": "Reference to car model"
+    },
+    "service_type": {
+      "type": "string",
+      "enum": [
+        "oil-change",
+        "brake-inspection",
+        "tire-rotation",
+        "air-filter",
+        "spark-plugs",
+        "coolant",
+        "transmission",
+        "battery"
+      ],
+      "description": "Type of maintenance service"
+    },
+    "interval_km": {
+      "type": "number",
+      "description": "Service interval in kilometers"
+    },
+    "interval_months": {
+      "type": "number",
+      "description": "Service interval in months"
+    },
+    "description_en": {
+      "type": "string"
+    },
+    "description_ar": {
+      "type": "string"
+    },
+    "related_product_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "priority": {
+      "type": "string",
+      "enum": [
+        "critical",
+        "important",
+        "recommended"
+      ],
+      "default": "recommended"
+    }
+  },
+  "required": [
+    "service_type",
+    "interval_km"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "UserVehicle",
+  "type": "object",
+  "properties": {
+    "user_id": {
+      "type": "string"
+    },
+    "car_model_id": {
+      "type": "string"
+    },
+    "nickname": {
+      "type": "string",
+      "description": "User's name for the car"
+    },
+    "year": {
+      "type": "number"
+    },
+    "current_mileage": {
+      "type": "number",
+      "description": "Current odometer reading in km"
+    },
+    "license_plate": {
+      "type": "string"
+    },
+    "color": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "user_id",
+    "year"
+  ]
+}

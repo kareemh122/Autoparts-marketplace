@@ -273,7 +273,6 @@ This proposal combines everything from previous tiers with **AI-powered intellig
 | **Session Security** | Secure token management |
 | **Password Policies** | Strong password enforcement |
 | **Two-Factor Auth (Admin)** | Extra admin security |
-| **IP Whitelist (Admin)** | Restrict admin access |
 | **Automated Backup** | Daily data backups |
 
 #### ⚡ Performance Optimization

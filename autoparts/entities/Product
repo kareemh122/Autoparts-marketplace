@@ -1,0 +1,95 @@
+{
+  "name": "Product",
+  "type": "object",
+  "properties": {
+    "name_en": {
+      "type": "string",
+      "description": "Product name in English"
+    },
+    "name_ar": {
+      "type": "string",
+      "description": "Product name in Arabic"
+    },
+    "slug": {
+      "type": "string",
+      "description": "URL-friendly identifier"
+    },
+    "sku": {
+      "type": "string",
+      "description": "Stock keeping unit"
+    },
+    "category_id": {
+      "type": "string",
+      "description": "Category reference"
+    },
+    "description_en": {
+      "type": "string",
+      "description": "Description in English"
+    },
+    "description_ar": {
+      "type": "string",
+      "description": "Description in Arabic"
+    },
+    "price": {
+      "type": "number",
+      "description": "Regular price in EGP"
+    },
+    "sale_price": {
+      "type": "number",
+      "description": "Discounted price if on sale"
+    },
+    "images": {
+      "type": "array",
+      "description": "Product image URLs",
+      "items": {
+        "type": "string"
+      }
+    },
+    "quantity": {
+      "type": "number",
+      "default": 0,
+      "description": "Stock quantity"
+    },
+    "low_stock_threshold": {
+      "type": "number",
+      "default": 5
+    },
+    "is_featured": {
+      "type": "boolean",
+      "default": false
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true
+    },
+    "compatible_cars": {
+      "type": "array",
+      "description": "List of compatible car models",
+      "items": {
+        "type": "string"
+      }
+    },
+    "specifications": {
+      "type": "object",
+      "description": "Technical specifications"
+    },
+    "rating": {
+      "type": "number",
+      "default": 0
+    },
+    "review_count": {
+      "type": "number",
+      "default": 0
+    },
+    "sold_count": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "required": [
+    "name_en",
+    "slug",
+    "sku",
+    "price"
+  ]
+}

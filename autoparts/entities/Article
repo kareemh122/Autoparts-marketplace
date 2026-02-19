@@ -1,0 +1,95 @@
+{
+  "name": "Article",
+  "type": "object",
+  "properties": {
+    "title_en": {
+      "type": "string",
+      "description": "Article title in English"
+    },
+    "title_ar": {
+      "type": "string",
+      "description": "Article title in Arabic"
+    },
+    "slug": {
+      "type": "string",
+      "description": "URL-friendly identifier"
+    },
+    "content_en": {
+      "type": "string",
+      "description": "Article content in English"
+    },
+    "content_ar": {
+      "type": "string",
+      "description": "Article content in Arabic"
+    },
+    "excerpt_en": {
+      "type": "string",
+      "description": "Short summary in English"
+    },
+    "excerpt_ar": {
+      "type": "string",
+      "description": "Short summary in Arabic"
+    },
+    "featured_image": {
+      "type": "string",
+      "description": "Article image URL"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "car-care",
+        "diy-guide",
+        "buying-guide",
+        "maintenance",
+        "seasonal"
+      ],
+      "default": "car-care"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "is_published": {
+      "type": "boolean",
+      "default": false
+    },
+    "is_featured": {
+      "type": "boolean",
+      "default": false
+    },
+    "views": {
+      "type": "number",
+      "default": 0
+    },
+    "reading_time": {
+      "type": "number",
+      "description": "Estimated reading time in minutes"
+    },
+    "meta_title": {
+      "type": "string"
+    },
+    "meta_description": {
+      "type": "string"
+    },
+    "related_products": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "author_name": {
+      "type": "string"
+    },
+    "published_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "title_en",
+    "slug",
+    "content_en"
+  ]
+}
